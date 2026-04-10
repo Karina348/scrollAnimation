@@ -1,0 +1,70 @@
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    max-width: 100%;
+    color: #ffffff;
+    background-color: #2d2d44;
+    height: 100px;
+    animation-name: fade;
+    animation-duration: auto;
+    animation-timeline: scroll(root block);
+    animation-range: 100hv 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    color: white;
+    background-color: #335657;
+}
+main {
+    min-height: 500vh;
+    display: grid;
+    background-color: #F8F8F8;
+    margin-top: 300px;
+    grid-template-rows: repeat(3,1fr);
+}
+
+@keyframes fade {
+    0% {
+        opacity: 0;
+        position: fixed;
+    }
+    20%,100% {
+        opacity: 1;
+        position: fixed;
+    }
+}
+
+
+img {
+    max-width: 100px;
+}
+.content {
+    padding: 300px;
+
+}
+
+.section {
+    view-timeline-name: --section-timeline;
+    view-timeline-axis: y;
+
+}
+
+@keyframes bright {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(3);
+        color: aqua;
+
+    }
+}
+
+.section h2 {
+    animation: bright;
+    animation-timeline: --sectoin-timeline;
+    animation-range: entry 0% cover 50%;
+}
